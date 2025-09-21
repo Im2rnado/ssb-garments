@@ -7,8 +7,8 @@
     "compile:sass": "sass assets/sass/main.scss assets/css/style.css -w",
     "build:css": "sass src/assets/sass/main.scss dist/css/style.css --no-source-map",
     "dev": "parcel src/index.html",
-    "build": "parcel build src/index.html src/it.html --public-url ./",
-    "prod": "parcel build src/index.html src/it.html"
+    "build": "parcel build src/index.html --public-url ./",
+    "prod": "parcel build src/index.html"
   },
   "author": "",
   "license": "ISC",
