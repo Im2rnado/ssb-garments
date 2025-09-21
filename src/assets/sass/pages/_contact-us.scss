@@ -1,0 +1,41 @@
+@use "../base/base";
+
+.contact-us {
+  overflow: hidden; //to hide contact form animation
+  margin-bottom: 0; // to reserve the box-shadow of the contact form (otherwise it gets cut out)
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    max-width: 80rem;
+    padding: 0rem var(--side-paddings);
+    @include base.container;
+
+    @media only screen and (max-width: base.$bp-medium) {
+      width: 90vw;
+    }
+  }
+
+  .dec-line {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  &__title {
+    text-align: center;
+    font-size: 6rem;
+    margin-bottom: 4rem;
+
+    @media only screen and (max-width: base.$bp-medium) {
+      font-size: 5rem;
+      margin-bottom: 3rem;
+    }
+
+    @media only screen and (max-width: base.$bp-small) {
+      font-size: 4rem;
+      margin-bottom: 2rem;
+    }
+  }
+}

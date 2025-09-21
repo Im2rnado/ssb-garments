@@ -1,0 +1,33 @@
+@use "../base/base";
+
+.footer {
+  background-color: #262F4C;
+  padding: 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+
+  &__content {
+    color: #fff;
+    margin: 0;
+  }
+
+  &__developer {
+    color: #cccccc;
+    margin: 0;
+
+    a {
+      color: #ABA48D;
+      text-decoration: none;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: #fff;
+        text-decoration: underline;
+      }
+    }
+  }
+}
