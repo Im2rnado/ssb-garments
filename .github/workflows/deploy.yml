@@ -60,10 +60,15 @@ jobs:
 
       - name: List build output
         run: |
-          echo "Contents of dist directory:"
-          ls -la dist/
-          echo "Contents of dist (recursive):"
-          find dist/ -type f
+          echo "Looking for build output..."
+          echo "Current directory contents:"
+          ls -la
+          echo "Contents of dist directory (if exists):"
+          ls -la dist/ || echo "No dist directory found"
+          echo "Searching for HTML files:"
+          find . -name "*.html" -not -path "./src/*" -not -path "./node_modules/*"
+          echo "Searching for any build output:"
+          find . -maxdepth 2 -type d -name "dist*" -o -name "build*" -o -name "out*"
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
