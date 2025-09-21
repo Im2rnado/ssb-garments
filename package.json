@@ -7,7 +7,7 @@
     "compile:sass": "sass assets/sass/main.scss assets/css/style.css -w",
     "build:css": "mkdir -p dist/css && sass src/assets/sass/main.scss dist/css/style.css --no-source-map",
     "dev": "parcel src/index.html",
-    "build": "parcel build src/index.html --public-url ./ --out-dir dist --detailed-report false",
+    "build": "parcel build src/index.html --out-dir dist --public-url ./ --no-minify --no-cache",
     "prod": "parcel build src/index.html"
   },
   "author": "",
