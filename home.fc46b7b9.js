@@ -4509,16 +4509,16 @@ var gallerySlider = (0, _tinySlider.tns)({
 });
 
 // Initializing Count up
-var countUpWorkers = new _countup.CountUp('count-up-workers', 75, {
+var countUpWorkers = new _countup.CountUp('count-up-workers', 170, {
   duration: 3
 });
-var countUpExperience = new _countup.CountUp('count-up-experience', 20, {
+var countUpExperience = new _countup.CountUp('count-up-experience', 40, {
   duration: 3
 });
-var countUpProdBase = new _countup.CountUp('count-up-prod-base', 10, {
+var countUpProdBase = new _countup.CountUp('count-up-prod-base', 1.4, {
   duration: 3
 });
-var countUpMonthlyCap = new _countup.CountUp('count-up-monthly-cap', 780, {
+var countUpMonthlyCap = new _countup.CountUp('count-up-monthly-cap', 260, {
   duration: 3
 });
 var statsSec = document.querySelector('.stats__cards');
@@ -4602,7 +4602,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "63104" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "59900" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
