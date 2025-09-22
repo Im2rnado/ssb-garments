@@ -55,10 +55,10 @@ const gallerySlider = tns({
 });
 
 // Initializing Count up
-const countUpWorkers = new CountUp('count-up-workers', 75, { duration: 3 });
-const countUpExperience = new CountUp('count-up-experience', 20, { duration: 3 });
-const countUpProdBase = new CountUp('count-up-prod-base', 10, { duration: 3 });
-const countUpMonthlyCap = new CountUp('count-up-monthly-cap', 780, { duration: 3 });
+const countUpWorkers = new CountUp('count-up-workers', 170, { duration: 3 });
+const countUpExperience = new CountUp('count-up-experience', 40, { duration: 3 });
+const countUpProdBase = new CountUp('count-up-prod-base', 1.4, { duration: 3 });
+const countUpMonthlyCap = new CountUp('count-up-monthly-cap', 260, { duration: 3 });
 
 const statsSec = document.querySelector('.stats__cards');
 const statsOptions = {
