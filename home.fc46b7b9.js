@@ -4515,10 +4515,11 @@ var countUpWorkers = new _countup.CountUp('count-up-workers', 170, {
 var countUpExperience = new _countup.CountUp('count-up-experience', 40, {
   duration: 3
 });
-var countUpProdBase = new _countup.CountUp('count-up-prod-base', 1.4, {
-  duration: 3
+var countUpProdBase = new _countup.CountUp('count-up-daily-prod', 1.4, {
+  duration: 3,
+  decimalPlaces: 1
 });
-var countUpMonthlyCap = new _countup.CountUp('count-up-monthly-cap', 260, {
+var countUpMonthlyCap = new _countup.CountUp('count-up-yearly-prod', 260, {
   duration: 3
 });
 var statsSec = document.querySelector('.stats__cards');
@@ -4602,7 +4603,7 @@ var parent = module.bundle.parent;
 if ((!parent || !parent.isParcelRequire) && typeof WebSocket !== 'undefined') {
   var hostname = "" || location.hostname;
   var protocol = location.protocol === 'https:' ? 'wss' : 'ws';
-  var ws = new WebSocket(protocol + '://' + hostname + ':' + "59900" + '/');
+  var ws = new WebSocket(protocol + '://' + hostname + ':' + "63417" + '/');
   ws.onmessage = function (event) {
     checkedAssets = {};
     assetsToAccept = [];
