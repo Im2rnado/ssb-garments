@@ -8,7 +8,6 @@ import scrollSpy from './scrollSpy';
 
 import '../sass/main.scss';
 
-
 // Initializing carousel
 
 const aboutUsSlider = tns({
@@ -57,8 +56,8 @@ const gallerySlider = tns({
 // Initializing Count up
 const countUpWorkers = new CountUp('count-up-workers', 170, { duration: 3 });
 const countUpExperience = new CountUp('count-up-experience', 40, { duration: 3 });
-const countUpProdBase = new CountUp('count-up-prod-base', 1.4, { duration: 3 });
-const countUpMonthlyCap = new CountUp('count-up-monthly-cap', 260, { duration: 3 });
+const countUpProdBase = new CountUp('count-up-daily-prod', 1.4, { duration: 3, decimalPlaces: 1 });
+const countUpMonthlyCap = new CountUp('count-up-yearly-prod', 260, { duration: 3 });
 
 const statsSec = document.querySelector('.stats__cards');
 const statsOptions = {
@@ -76,8 +75,6 @@ const statsCountUp = new IntersectionObserver(function (entries, statsCountUp) {
     countUpProdBase.start();
     countUpMonthlyCap.start();
     statsCountUp.unobserve(entry.target);
-
-
   })
 }, statsOptions);
 

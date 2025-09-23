@@ -4,7 +4,6 @@
     &__container {
         padding: 0rem var(--side-paddings);
         @include base.container;
-        padding-top: 16rem;
     }
 
     .dec-line {
@@ -62,7 +61,7 @@
 
     &__card {
         background-color: #fff;
-        padding: 4rem 3rem;
+        padding: 3rem;
         border-radius: 1rem;
         box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.1);
         text-align: center;
