@@ -1410,13 +1410,8 @@ a {
 }
 @media only screen and (max-width: 50em) {
   .egypt-advantages__card-title {
-    font-size: 2rem;
+    font-size: 3rem;
     margin-bottom: 0.6rem;
-  }
-}
-@media only screen and (max-width: 37.5em) {
-  .egypt-advantages__card-title {
-    font-size: 1.8rem;
   }
 }
 .egypt-advantages__card-subtitle {
@@ -1428,25 +1423,6 @@ a {
 }
 @media only screen and (max-width: 50em) {
   .egypt-advantages__card-subtitle {
-    font-size: 1.4rem;
-  }
-}
-@media only screen and (max-width: 37.5em) {
-  .egypt-advantages__card-subtitle {
-    font-size: 1.3rem;
-  }
-}
-.egypt-advantages__card:nth-child(1) .egypt-advantages__card-title, .egypt-advantages__card:nth-child(2) .egypt-advantages__card-title {
-  margin-bottom: 0;
-  font-size: 2.4rem;
-}
-@media only screen and (max-width: 50em) {
-  .egypt-advantages__card:nth-child(1) .egypt-advantages__card-title, .egypt-advantages__card:nth-child(2) .egypt-advantages__card-title {
-    font-size: 2.2rem;
-  }
-}
-@media only screen and (max-width: 37.5em) {
-  .egypt-advantages__card:nth-child(1) .egypt-advantages__card-title, .egypt-advantages__card:nth-child(2) .egypt-advantages__card-title {
     font-size: 2rem;
   }
 }
@@ -1841,8 +1817,8 @@ a {
 }
 @media only screen and (max-width: 50em) {
   .services__card-title {
-    font-size: 2rem;
-    margin-bottom: 1.2rem;
+    font-size: 2.8rem;
+    margin-bottom: 0.6rem;
   }
 }
 .services__card-content {
@@ -1853,7 +1829,7 @@ a {
 }
 @media only screen and (max-width: 50em) {
   .services__card-content {
-    font-size: 1.5rem;
+    font-size: 1.75rem;
   }
 }
 
