@@ -16,10 +16,12 @@
   &__item {
     width: 30rem;
     height: 45rem;
+
     @media only screen and (max-width: 700px) {
       // width: 10rem;
       height: 60rem;
     }
+
     /*
     &--1 {
       grid-row: 2 / span 2;
@@ -67,7 +69,19 @@
 
 .slider2 {
   height: 50rem;
+  // Improve touch handling on mobile
+  touch-action: pan-y pinch-zoom;
+
+  @media only screen and (max-width: 900px) {
+    touch-action: manipulation;
+    height: 45rem;
+  }
+
+  @media only screen and (max-width: 600px) {
+    height: 40rem;
+  }
+
   @media only screen and (max-width: 500px) {
-    // height: 60rem;
+    height: 35rem;
   }
 }

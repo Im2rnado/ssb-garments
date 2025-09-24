@@ -41,6 +41,12 @@
     top: 0;
     right: 5rem;
 
+    // For SVG images (not ion-icons)
+    &[src] {
+      width: 10.4rem;
+      height: 10.4rem;
+    }
+
     @media only screen and (max-width: base.$bp-largest) {
       right: 2.8rem;
     }

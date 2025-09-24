@@ -56,6 +56,10 @@
       //1400 org
       width: 100vw;
     }
+
+    @media only screen and (max-width: base.$bp-medium) {
+      height: 40rem;
+    }
   }
 
   .slide-container {
@@ -70,11 +74,26 @@
     }
   }
 
-  &__slide {}
+  &__slide {
+    // Improve touch handling on mobile
+    touch-action: pan-y pinch-zoom;
+
+    @media only screen and (max-width: 900px) {
+      touch-action: manipulation;
+    }
+  }
 
   &__picture {
     object-fit: cover;
     height: 35rem;
     // width: auto;
+
+    @media only screen and (max-width: 900px) {
+      height: 30rem;
+    }
+
+    @media only screen and (max-width: 600px) {
+      height: 25rem;
+    }
   }
 }

@@ -46,35 +46,65 @@ a {
   outline: 0;
 }
 
-.tns-controls button {
-  position: relative;
-  // border: 2px solid #ABA48D;
-  border: none;
-  outline: none;
-  // border-radius: 50%;
-  font-size: 2rem;
-  color: #000;
-  width: 4rem;
-  height: 4rem;
-  background-color: #fff;
-  background-color: transparent;
-  z-index: 100;
+.tns-controls {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-left: 2rem;
+  gap: 1rem;
 
-  //to center
-  text-align: center;
-  vertical-align: middle;
+  button {
+    position: relative;
+    border: 2px solid #ABA48D;
+    outline: none;
+    border-radius: 50%;
+    font-size: 2rem;
+    color: #ABA48D;
+    width: 5rem;
+    height: 5rem;
+    background-color: rgba(255, 255, 255, 0.9);
+    z-index: 100;
+    cursor: pointer;
+    transition: all 0.3s ease;
 
-  &:first-child {
-    margin-right: 0.5rem;
-    animation: back-forth-reverse 1s ease-in-out infinite;
-  }
+    //to center
+    text-align: center;
+    vertical-align: middle;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-  &:last-child {
-    animation: back-forth 1s ease-in-out infinite;
-  }
+    &:hover {
+      background-color: #ABA48D;
+      color: #fff;
+      transform: scale(1.05);
+    }
 
-  @media only screen and (max-width: 1400px) {
-    margin-left: 2rem;
+    &:active {
+      transform: scale(0.95);
+    }
+
+    &:first-child {
+      animation: back-forth-reverse 2s ease-in-out infinite;
+    }
+
+    &:last-child {
+      animation: back-forth 2s ease-in-out infinite;
+    }
+
+    // Mobile specific improvements
+    @media only screen and (max-width: 900px) {
+      width: 6rem;
+      height: 6rem;
+      font-size: 2.4rem;
+      border-width: 3px;
+    }
+
+    @media only screen and (max-width: 600px) {
+      width: 5.5rem;
+      height: 5.5rem;
+      font-size: 2.2rem;
+    }
   }
 }
 

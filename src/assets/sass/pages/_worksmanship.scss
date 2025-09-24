@@ -8,19 +8,38 @@
     @include base.container;
   }
 
-  .dec-line {}
+  .dec-line {
+    @media only screen and (max-width: base.$bp-medium) {
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
 
-  &__title {}
+  &__title {
+    @media only screen and (max-width: base.$bp-medium) {
+      text-align: center;
+      font-size: 5rem;
+    }
+
+    @media only screen and (max-width: base.$bp-small) {
+      font-size: 4rem;
+    }
+  }
 
   &__content {
     margin-left: 33%;
+    line-height: 1.7;
+    font-size: 2rem;
 
     @media only screen and (max-width: base.$bp-largest) {
       margin-left: 20%;
     }
 
-    @media only screen and (max-width: base.$bp-largest) {
+    @media only screen and (max-width: base.$bp-medium) {
       margin-left: 0;
+      font-size: 1.8rem;
+      line-height: 1.6;
+      padding: 0 1rem;
     }
   }
 }

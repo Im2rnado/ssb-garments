@@ -13,44 +13,78 @@ import '../sass/main.scss';
 const aboutUsSlider = tns({
   container: '.slide-1__slide',
   gutter: 20,
-  mouseDrag: true, //testing, remove later
+  mouseDrag: true,
+  touch: true,
+  swipeAngle: false,
+  preventActionWhenRunning: true,
   controls: true,
   controlsText: ["<", ">"],
   autoWidth: true,
   autoplay: true,
+  autoplayTimeout: 4000,
   autoplayButtonOutput: false,
   nav: false,
   rewind: true,
+  speed: 400,
+  responsive: {
+    640: {
+      controls: true,
+      touch: true,
+      mouseDrag: true,
+      gutter: 15,
+    },
+    900: {
+      controls: true,
+      touch: true,
+      mouseDrag: true,
+      gutter: 20,
+    }
+  }
 })
 
 const gallerySlider = tns({
   container: '.slider2',
   gutter: 20,
   mouseDrag: true,
-  controls: true,
-  controlsText: ["<", ">"],
+  touch: true,
+  swipeAngle: false,
+  preventActionWhenRunning: true,
+  controls: false, // Disabled controls for gallery slider
   autoplay: true,
+  autoplayTimeout: 5000,
   autoplayButtonOutput: false,
   nav: false,
   rewind: true,
+  speed: 400,
   responsive: {
     1200: {
       items: 5,
+      touch: true,
+      mouseDrag: true,
     },
     1000: {
       items: 4,
+      touch: true,
+      mouseDrag: true,
     },
     700: {
       items: 3,
+      touch: true,
+      mouseDrag: true,
     },
     600: {
       items: 2,
+      touch: true,
+      mouseDrag: true,
+      gutter: 15,
     },
     0: {
       items: 1,
+      touch: true,
+      mouseDrag: true,
+      gutter: 10,
     }
   }
-
 });
 
 // Initializing Count up

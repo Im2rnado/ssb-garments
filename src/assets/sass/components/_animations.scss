@@ -17,18 +17,21 @@
         transform: translateY(600px);
         opacity: 0;
     }
+
     100% {
         -webkit-transform: translateY(0);
         transform: translateY(0);
         opacity: 1;
     }
 }
+
 @keyframes slide-in-bottom--lg {
     0% {
         -webkit-transform: translateY(600px);
         transform: translateY(600px);
         opacity: 0;
     }
+
     100% {
         -webkit-transform: translateY(0);
         transform: translateY(0);
@@ -51,14 +54,14 @@
     animation: back-forth 1s ease-in-out infinite;
 }
 
-@keyframes back-forth{
+@keyframes back-forth {
 
     0% {
         transform: translateX(0);
     }
 
     50% {
-        transform: translateX(1rem);
+        transform: translateX(0.3rem);
     }
 
     100% {
@@ -66,14 +69,14 @@
     }
 }
 
-@keyframes back-forth-reverse{
+@keyframes back-forth-reverse {
 
     0% {
         transform: translateX(0);
     }
 
     50% {
-        transform: translateX(-1rem);
+        transform: translateX(-0.3rem);
     }
 
     100% {
