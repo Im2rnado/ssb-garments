@@ -504,7 +504,7 @@ sup {
     transform: translateX(0);
   }
   50% {
-    transform: translateX(1rem);
+    transform: translateX(0.3rem);
   }
   100% {
     transform: translateX(0);
@@ -515,7 +515,7 @@ sup {
     transform: translateX(0);
   }
   50% {
-    transform: translateX(-1rem);
+    transform: translateX(-0.3rem);
   }
   100% {
     transform: translateX(0);
@@ -566,30 +566,59 @@ a {
   outline: 0;
 }
 
+.tns-controls {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-left: 2rem;
+  gap: 1rem;
+}
 .tns-controls button {
   position: relative;
-  border: none;
+  border: 2px solid #ABA48D;
   outline: none;
+  border-radius: 50%;
   font-size: 2rem;
-  color: #000;
-  width: 4rem;
-  height: 4rem;
-  background-color: #fff;
-  background-color: transparent;
+  color: #ABA48D;
+  width: 5rem;
+  height: 5rem;
+  background-color: rgba(255, 255, 255, 0.9);
   z-index: 100;
+  cursor: pointer;
+  transition: all 0.3s ease;
   text-align: center;
   vertical-align: middle;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tns-controls button:hover {
+  background-color: #ABA48D;
+  color: #fff;
+  transform: scale(1.05);
+}
+.tns-controls button:active {
+  transform: scale(0.95);
 }
 .tns-controls button:first-child {
-  margin-right: 0.5rem;
-  animation: back-forth-reverse 1s ease-in-out infinite;
+  animation: back-forth-reverse 2s ease-in-out infinite;
 }
 .tns-controls button:last-child {
-  animation: back-forth 1s ease-in-out infinite;
+  animation: back-forth 2s ease-in-out infinite;
 }
-@media only screen and (max-width: 1400px) {
+@media only screen and (max-width: 900px) {
   .tns-controls button {
-    margin-left: 2rem;
+    width: 6rem;
+    height: 6rem;
+    font-size: 2.4rem;
+    border-width: 3px;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .tns-controls button {
+    width: 5.5rem;
+    height: 5.5rem;
+    font-size: 2.2rem;
   }
 }
 
@@ -632,6 +661,10 @@ a {
   font-size: 10.4rem;
   top: 0;
   right: 5rem;
+}
+.card__icon[src] {
+  width: 10.4rem;
+  height: 10.4rem;
 }
 @media only screen and (max-width: 75em) {
   .card__icon {
@@ -808,7 +841,25 @@ a {
 
 .slider2 {
   height: 50rem;
+  touch-action: pan-y pinch-zoom;
 }
+@media only screen and (max-width: 900px) {
+  .slider2 {
+    touch-action: manipulation;
+    height: 45rem;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .slider2 {
+    height: 40rem;
+  }
+}
+@media only screen and (max-width: 500px) {
+  .slider2 {
+    height: 35rem;
+  }
+}
+
 /*!
  * Hamburgers
  * @description Tasty CSS-animated hamburgers
@@ -1254,6 +1305,11 @@ a {
     width: 100vw;
   }
 }
+@media only screen and (max-width: 50em) {
+  .slide-1 .dec-block {
+    height: 40rem;
+  }
+}
 .slide-1 .slide-container {
   padding-top: 2rem;
   margin-left: 25rem;
@@ -1264,9 +1320,27 @@ a {
     margin-left: 0;
   }
 }
+.slide-1__slide {
+  touch-action: pan-y pinch-zoom;
+}
+@media only screen and (max-width: 900px) {
+  .slide-1__slide {
+    touch-action: manipulation;
+  }
+}
 .slide-1__picture {
   object-fit: cover;
   height: 35rem;
+}
+@media only screen and (max-width: 900px) {
+  .slide-1__picture {
+    height: 30rem;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .slide-1__picture {
+    height: 25rem;
+  }
 }
 
 .contact-us {
@@ -1310,7 +1384,41 @@ a {
   }
 }
 
+.egypt-advantages {
+  position: relative;
+  padding: 8rem 0;
+  margin-bottom: 5rem;
+}
+.egypt-advantages::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url(/cairo.f204f77e.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: -2;
+}
+@media only screen and (max-width: 50em) {
+  .egypt-advantages::before {
+    background-position: center right;
+  }
+}
+.egypt-advantages::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 5%, rgba(255, 255, 255, 0.85) 40%, rgba(171, 164, 141, 0.1) 100%);
+  z-index: -1;
+}
 .egypt-advantages__container {
+  position: relative;
+  z-index: 1;
   padding: 0rem var(--side-paddings);
   max-width: 1440px;
   margin: 0 auto;
@@ -1370,21 +1478,41 @@ a {
   }
 }
 .egypt-advantages__card {
-  background-color: #fff;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   padding: 3rem;
-  border-radius: 1rem;
-  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.1);
+  border-radius: 1.5rem;
+  box-shadow: 0 0.8rem 3.2rem rgba(0, 0, 0, 0.12), 0 0.2rem 0.8rem rgba(0, 0, 0, 0.08);
   text-align: center;
-  transition: all 0.3s ease;
-  border: 1px solid #f0f0f0;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid rgba(255, 255, 255, 0.6);
   min-height: 12rem;
   display: flex;
   align-items: center;
   justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.egypt-advantages__card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(145deg, rgba(171, 164, 141, 0.05) 0%, transparent 50%, rgba(171, 164, 141, 0.03) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
 }
 .egypt-advantages__card:hover {
-  transform: translateY(-0.5rem);
-  box-shadow: 0 2rem 4rem rgba(0, 0, 0, 0.15);
+  transform: translateY(-0.8rem) scale(1.02);
+  box-shadow: 0 2rem 6rem rgba(0, 0, 0, 0.15), 0 0.5rem 1.5rem rgba(171, 164, 141, 0.2);
+  background: rgba(255, 255, 255, 0.98);
+}
+.egypt-advantages__card:hover::before {
+  opacity: 1;
 }
 @media only screen and (max-width: 50em) {
   .egypt-advantages__card {
@@ -1481,7 +1609,7 @@ a {
 .experience__content {
   line-height: 1.7;
   font-weight: 500;
-  width: 46rem;
+  width: 48rem;
   text-align: right;
 }
 @media only screen and (max-width: 50em) {
@@ -1674,7 +1802,7 @@ a {
   position: relative;
 }
 .portfolio__container {
-  margin-bottom: 5rem;
+  margin-top: 5rem;
   padding: 0rem var(--side-paddings);
   padding-top: 0;
   position: relative;
@@ -1698,13 +1826,23 @@ a {
   display: block;
   background-color: rgba(171, 164, 141, 0.8);
   position: absolute;
-  top: 4.5rem;
+  top: 21rem;
   left: 0;
   right: 110rem;
   bottom: 65rem;
   width: 110rem;
-  height: 65rem;
+  height: 52rem;
   z-index: -1;
+}
+@media only screen and (max-width: 50em) {
+  .portfolio .dec-block {
+    height: 40rem;
+    top: 36rem;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+  }
 }
 
 @media only screen and (max-width: 75em) {
@@ -1805,7 +1943,7 @@ a {
 .services__icon[src] {
   width: 4.5rem;
   height: 4.5rem;
-  filter: invert(0.6) sepia(1) saturate(1.2) hue-rotate(35deg) brightness(0.8);
+  filter: brightness(0) invert(60%) sepia(40%) saturate(100%) hue-rotate(10deg) brightness(90%) contrast(90%);
 }
 @media only screen and (max-width: 50em) {
   .services__icon[src] {
@@ -1890,17 +2028,39 @@ a {
   max-width: 1440px;
   margin: 0 auto;
 }
+@media only screen and (max-width: 50em) {
+  .worksmanship .dec-line {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+@media only screen and (max-width: 50em) {
+  .worksmanship__title {
+    text-align: center;
+    font-size: 5rem;
+  }
+}
+@media only screen and (max-width: 37.5em) {
+  .worksmanship__title {
+    font-size: 4rem;
+  }
+}
 .worksmanship__content {
   margin-left: 33%;
+  line-height: 1.7;
+  font-size: 2rem;
 }
 @media only screen and (max-width: 75em) {
   .worksmanship__content {
     margin-left: 20%;
   }
 }
-@media only screen and (max-width: 75em) {
+@media only screen and (max-width: 50em) {
   .worksmanship__content {
     margin-left: 0;
+    font-size: 1.8rem;
+    line-height: 1.6;
+    padding: 0 1rem;
   }
 }
 
