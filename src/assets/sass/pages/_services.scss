@@ -4,7 +4,6 @@
     &__container {
         padding: 0rem var(--side-paddings);
         @include base.container;
-        padding-top: 16rem;
     }
 
     .dec-line {
