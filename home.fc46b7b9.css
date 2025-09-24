@@ -791,7 +791,8 @@ a {
 }
 @media only screen and (max-width: 700px) {
   .gallery__item {
-    height: 60rem;
+    width: 30rem;
+    height: 50rem;
   }
 }
 .gallery__item {
@@ -846,17 +847,6 @@ a {
 @media only screen and (max-width: 900px) {
   .slider2 {
     touch-action: manipulation;
-    height: 45rem;
-  }
-}
-@media only screen and (max-width: 600px) {
-  .slider2 {
-    height: 40rem;
-  }
-}
-@media only screen and (max-width: 500px) {
-  .slider2 {
-    height: 35rem;
   }
 }
 
@@ -1836,7 +1826,7 @@ a {
 }
 @media only screen and (max-width: 50em) {
   .portfolio .dec-block {
-    height: 40rem;
+    height: 56rem;
     top: 36rem;
     left: 0;
     right: 0;
