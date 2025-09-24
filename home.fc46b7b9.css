@@ -329,10 +329,10 @@ template {
 }
 
 section {
-  margin-bottom: 16rem;
+  margin-bottom: 8rem;
 }
 section:first-of-type {
-  margin-top: 16rem;
+  margin-top: 8rem;
 }
 
 *,
@@ -1860,7 +1860,6 @@ a {
   padding: 0rem var(--side-paddings);
   max-width: 1440px;
   margin: 0 auto;
-  padding-top: 16rem;
 }
 .services .dec-line {
   margin-left: auto;
