@@ -6,8 +6,8 @@
   "scripts": {
     "compile:sass": "sass assets/sass/main.scss assets/css/style.css -w",
     "dev": "parcel src/index.html",
-    "build": "parcel build src/index.html --public-url ./",
-    "prod": "parcel build src/index.html",
+    "build": "parcel build src/index.html src/it.html --public-url ./",
+    "prod": "parcel build src/index.html src/it.html",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },

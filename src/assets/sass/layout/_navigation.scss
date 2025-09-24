@@ -93,12 +93,12 @@
       overflow: auto;
       list-style: none;
       display: grid;
-      grid-template-columns: repeat(5, max-content);
+      grid-template-columns: repeat(6, max-content);
       // -ms-overflow-style: none;
       // scrollbar-width: none;
 
       li:not(:last-child) {
-        margin-right: 6rem;
+        margin-right: 4rem;
 
         @media only screen and (max-width: 900px) {
           margin-right: 0;
@@ -165,6 +165,29 @@
           // width: calc(100% - 4rem);
           // transform: scaleX(0.75);
           transform: scaleX(1);
+        }
+      }
+
+      // Language switcher styling
+      &#it-link {
+        font-size: 1.3rem;
+        margin-left: -1rem;
+        margin-top: 1.5rem;
+        font-weight: 400;
+        opacity: 0.8;
+        border: 1px solid currentColor;
+        border-radius: 0.3rem;
+        padding: 0.5rem 1rem;
+        transition: all 0.3s ease;
+
+        &::after {
+          display: none; // Remove underline for language link
+        }
+
+        &:hover {
+          background-color: #ABA48D;
+          color: #fff;
+          border-color: #ABA48D;
         }
       }
     }
